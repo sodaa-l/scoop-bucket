@@ -1,0 +1,25 @@
+{
+    "version": "0.1.0",
+    "description": "Standalone Bilibili download CLI with exact stream selection and headless JSON contract.",
+    "homepage": "https://github.com/sodaa-l/BBDown-CLI",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sodaa-l/BBDown-CLI/releases/download/v0.1.0/bbdown-cli-0.1.0-win-x64.zip",
+            "hash": "aea4b6a069299fb6eaa860be726836af827bb4ec6ba33dc27efa984cee63607b"
+        }
+    },
+    "bin": "bbdown-cli.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/sodaa-l/BBDown-CLI/releases/download/v$version/bbdown-cli-$version-win-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/sodaa-l/BBDown-CLI/releases/download/v$version/bbdown-cli-$version-win-x64.zip.sha256",
+            "regex": "([a-fA-F0-9]{64})"
+        }
+    }
+}
